@@ -1,0 +1,48 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Native/CUDA build output
+/build/
+/bin/
+/out/
+/data/
+/results/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.exe
+*.out
+*.ptx
+*.cubin
+*.fatbin
+*.d
+
+# CUDA profiler output
+*.nsys-rep
+*.qdrep
+*.sqlite
+*.ncu-rep
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+tools

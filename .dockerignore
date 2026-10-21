@@ -1,0 +1,4 @@
+# Application source is bind-mounted.
+**
+!Dockerfile
+!docker-entrypoint.sh
