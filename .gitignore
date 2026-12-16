@@ -46,3 +46,4 @@ __pycache__/
 Thumbs.db
 *.log
 tools
+report
